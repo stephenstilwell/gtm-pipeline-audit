@@ -127,3 +127,11 @@ npm test
 ## License
 
 MIT
+
+---
+
+**Built by Stephen Stilwell**
+
+GTM Engineering · Product Storytelling · Commercial Systems
+
+[Website](https://stephenstilwell.com/) · [LinkedIn](https://www.linkedin.com/in/stilwellstephen/) · [GitHub](https://github.com/stephenstilwell) · [GTM Workbench](https://gtm-workbench-beta.vercel.app/)
